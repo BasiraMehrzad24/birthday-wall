@@ -59,7 +59,7 @@ export default function About() {
 
               <div className="rotate-[-3deg] overflow-hidden rounded-[40px] border-4 border-white bg-white p-3 shadow-[0_0_50px_rgba(236,72,153,0.25)] transition duration-500 hover:rotate-0 hover:scale-105">
                 <img
-                  src="/me.png"
+                  src="/me.webp"
                   alt="Basira"
                   className="h-[550px] w-full rounded-[30px] object-cover"
                 />

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import banner from "../assets/banner.png";
+import banner from "../assets/banner.webp";
 
 export default function Hero() {
   return (
